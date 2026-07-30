@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sound Party</title>
+<meta name="description" content="Privacy policy for Sound Party, Sound Party Lite, Sound Party Pro, and Sound Party TV.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%A7%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #12081f;
+    --bg2: #1c0f33;
+    --card: rgba(255, 255, 255, 0.055);
+    --card-edge: rgba(255, 255, 255, 0.12);
+    --ink: #f2edfa;
+    --ink-dim: #b9aed1;
+    --purple: #8b5cf6;
+    --teal: #2dd4bf;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1;
+    background:
+      radial-gradient(1000px 700px at 10% 0%, rgba(139, 92, 246, 0.22), transparent 55%),
+      linear-gradient(180deg, var(--bg2), var(--bg) 40%);
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 22px 70px; }
+  header.site { display: flex; align-items: center; justify-content: space-between; padding: 20px 0 40px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; color: var(--ink); }
+  .logo .dot {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple), var(--teal));
+    display: grid; place-items: center; font-size: 1rem;
+  }
+  header.site a.back { color: var(--ink-dim); text-decoration: none; font-size: .92rem; }
+  header.site a.back:hover { color: var(--ink); }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -.02em; margin-bottom: 6px; }
+  .updated { color: var(--ink-dim); font-size: .9rem; margin-bottom: 34px; }
+  h2 { font-size: 1.25rem; margin: 38px 0 12px; letter-spacing: -.01em; }
+  p, li { color: var(--ink-dim); font-size: .97rem; }
+  p { margin-bottom: 14px; }
+  strong { color: var(--ink); }
+  ul { padding-left: 22px; margin-bottom: 14px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--teal); }
+  table {
+    width: 100%; border-collapse: collapse; margin: 16px 0 24px;
+    background: var(--card); border: 1px solid var(--card-edge); border-radius: 12px;
+    overflow: hidden; font-size: .93rem;
+  }
+  th, td { text-align: left; padding: 12px 14px; vertical-align: top; border-bottom: 1px solid var(--card-edge); }
+  tr:last-child td { border-bottom: none; }
+  th { color: var(--ink); font-weight: 650; background: rgba(255, 255, 255, 0.04); }
+  td:first-child { white-space: nowrap; color: var(--ink); }
+  .table-scroll { overflow-x: auto; }
+  @media (max-width: 560px) { td:first-child { white-space: normal; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="logo" href="index.html"><span class="dot">🎧</span> Sound Party</a>
+    <a class="back" href="index.html">← Back to site</a>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 2026-07-29</p>
+
+  <p>Sound Party ("the app") is built to play audio in sync across devices on your own local
+  Wi-Fi network. This policy explains what the app does and does not do with your data.</p>
+
+  <p>The phone app ships in two editions: <strong>Sound Party Pro</strong> (paid) and
+  <strong>Sound Party Lite</strong> (free, ad-supported). Everything in this policy applies to
+  both editions and to Sound Party TV, except the "Advertising (Lite edition only)" section,
+  which applies only to Lite.</p>
+
+  <h2>What the app does NOT do</h2>
+  <ul>
+    <li>It does <strong>not</strong> collect, store, or transmit any personal data to us or to
+    any third party. There are no developer-run servers — the app has no backend at all. (In
+    Lite, Google's advertising SDK communicates with Google to serve ads — see the advertising
+    section below. That traffic goes to Google, never to us.)</li>
+    <li>Pro and TV do <strong>not</strong> contain ads, analytics, or trackers of any kind, and
+    do <strong>not</strong> access the internet outside your local network. All discovery,
+    control, and audio traffic stays on the Wi-Fi network your devices are already connected
+    to.</li>
+    <li>It does <strong>not</strong> record or transmit your microphone audio. (See the
+    permissions table below for what <code>RECORD_AUDIO</code>/media-capture permissions are
+    actually used for.)</li>
+  </ul>
+
+  <h2>Advertising (Lite edition only)</h2>
+  <p>Sound Party Lite shows banner ads and optional rewarded ads (to extend the daily free
+  listening time). Ads are served by <strong>Google AdMob</strong> (Google Mobile Ads SDK). To
+  serve and measure ads, Google's SDK may collect and process data such as your device's
+  advertising ID, IP address, coarse location derived from it, and device/diagnostic
+  information. We do not receive this data.</p>
+  <ul>
+    <li>How Google uses this data:
+    <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+    <li>Google's privacy policy:
+    <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+    <li>In the European Economic Area, the UK, and Switzerland, the app shows Google's consent
+    form before any ads load, and you can change your choice at any time via the "Ad privacy"
+    link next to the ad banner.</li>
+    <li>You can reset or delete your device's advertising ID in Android settings
+    (Settings → Privacy → Ads).</li>
+  </ul>
+  <p>Sound Party Pro contains no ads and no advertising SDK. If you prefer no ads and no
+  ad-related data processing at all, use Sound Party Pro.</p>
+
+  <h2>What the app does with permissions it requests</h2>
+  <div class="table-scroll">
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr>
+        <td>Local network / Wi-Fi state</td>
+        <td>Discover other Sound Party devices (phones, TV, desktop server) on the same
+        network, and stream audio to them.</td>
+      </tr>
+      <tr>
+        <td>Notifications</td>
+        <td>Show the "party is running" ongoing notification required by Android while a party
+        is active in the background.</td>
+      </tr>
+      <tr>
+        <td>Bluetooth</td>
+        <td>Only used to check whether your phone supports Auracast (LE Audio broadcast) and to
+        hand you off to Android's own "Audio Sharing" settings screen — the app does not read
+        your Bluetooth device list or connect to devices directly.</td>
+      </tr>
+      <tr>
+        <td>Audio playback capture / RECORD_AUDIO</td>
+        <td>Used <strong>only</strong> when you explicitly tap "Share app audio" and approve
+        the Android system's screen-capture consent dialog. This lets the app share sound from
+        apps that allow it (e.g. YouTube) with the party. Netflix, Prime Video, Spotify, and
+        other DRM-protected apps block this at the operating-system level — the app cannot and
+        does not capture their audio. No audio is saved to disk or sent anywhere except to the
+        other devices in your own party, over your local network.</td>
+      </tr>
+    </table>
+  </div>
+
+  <h2>Local network communication</h2>
+  <p>Sound Party's core function is streaming audio between devices on your Wi-Fi network
+  (phones, an Android TV, or a desktop running the optional Sound Party Server). This traffic
+  is not encrypted (it's a local protocol, not a public internet service) — treat it the way
+  you'd treat any other local-network media-sharing tool (e.g. casting or DLNA), and only run
+  it on networks you trust.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this same location with a
+  new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be raised via the project's
+  <a href="https://github.com/prince11jose/sound-party/issues">issue tracker</a>.</p>
+</div>
+</body>
+</html>
